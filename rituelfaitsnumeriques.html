@@ -101,7 +101,7 @@ h2{margin:6px 0 2px;font-size:1.3rem;color:var(--bleu)}
 .grille div.v{border-color:var(--vert)}.grille div.o{border-color:var(--orange)}.grille div.r{border-color:var(--rouge)}
 .grille .fr{font-size:.8em}
 </style>
-<script>fetch("https://boussoleebep-stats-default-rtdb.europe-west1.firebasedatabase.app/counts/rituel-faits-numeriques.json").then(function(r){return r.json();}).then(function(n){return fetch("https://boussoleebep-stats-default-rtdb.europe-west1.firebasedatabase.app/counts/rituel-faits-numeriques.json",{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify((n||0)+1)});}).catch(function(){});</script>
+<script>(function(){if(document.referrer&&document.referrer.indexOf('christophejean13008.github.io/all/')>=0)return;fetch("https://boussoleebep-stats-default-rtdb.europe-west1.firebasedatabase.app/counts/rituel-faits-numeriques.json").then(function(r){return r.json();}).then(function(n){return fetch("https://boussoleebep-stats-default-rtdb.europe-west1.firebasedatabase.app/counts/rituel-faits-numeriques.json",{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify((n||0)+1)});}).catch(function(){});})();</script>
 </head>
 <body>
 
